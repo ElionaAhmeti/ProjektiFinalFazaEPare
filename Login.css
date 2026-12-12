@@ -1,0 +1,135 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+main {
+    display: flex;
+    min-height: calc(100vh - 65px);
+}
+
+
+.left-side {
+    width: 39%;
+    background-color: #e8efff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.left-side img{
+    width: 500px;
+    height: 90%;
+}
+
+.right-side {
+    width: 61%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+}
+
+.login-form {
+    width: 70%;
+    max-width: 430px;
+}
+
+.login-form h1 {
+    font-size: 27px;
+    color: #17233b;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #555555;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+form > label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #222222;
+}
+
+.input-box {
+    width: 100%;
+    height: 43px;
+    border: 1px solid #dddddd;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+.input-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+.input-box span {
+    color: #555555;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5px 0 25px;
+    font-size: 13px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.remember input {
+    accent-color: #164acb;
+    width: 15px;
+    height: 15px;
+}
+
+.options a {
+    color: #164acb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+button {
+    width: 100%;
+    height: 45px;
+    background-color: #164acb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #103ca8;
+}
+
+.register-text {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #555555;
+}
+
+.register-text a {
+    color: #164acb;
+    text-decoration: none;
+    font-weight: bold;
+}   

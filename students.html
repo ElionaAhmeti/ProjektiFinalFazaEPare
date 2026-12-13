@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studentët | StudentHub</title>
+
+<link rel="stylesheet" href="students.css">
+<script src="students.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+<div class="nav-wrap">
+
+<a class="logo" href="index.html">
+🎓Student<span>Hub</span>
+</a>
+
+<nav aria-label="Navigimi kryesor">
+<a href="ballina.html" data-page="ballina.html">Ballina</a>
+<a href="students.html" data-page="students.html">Studentët</a>
+<a href="courses.html" data-page="courses.html">Kurset</a>
+<a href="login.html" data-page="login.html">Login</a>
+<a class="nav-cta" href="register.html"data-page="register.html">Register</a>
+</nav>
+
+</div>
+</header>
+
+<main class="container">
+
+<section class="page-heading">
+<p class="eyebrow">MENAXHIMI AKADEMIK</p>
+
+<h1>Studentët</h1>
+
+<p>
+Këtu mund të shikoni dhe menaxhoni listën e studentëve.
+</p>
+</section>
+
+<section class="panel students-panel">
+
+<div class="students-top">
+
+<div>
+<h2>Lista e studentëve</h2>
+<p class="muted">Të gjithë studentët e regjistruar.</p>
+</div>
+
+<button type="button" class="button"
+id="showStudentForm">
++ Shto Student
+</button>
+
+</div>
+
+<div class="student-search">
+<input type="text" id="searchStudent"placeholder="Kërko studentin...">
+</div>
+
+
+<form id="studentForm" class="student-form" hidden>
+
+<h3>Shto student të ri</h3>
+
+<div class="form-grid">
+
+<div class="form-group">
+<label for="studentName">Emri dhe mbiemri</label>
+<input type="text" id="studentName"
+placeholder="Shkruaj emrin" required>
+</div>
+
+<div class="form-group">
+<label for="studentEmail">Email</label>
+<input type="email" id="studentEmail"
+placeholder="student@email.com" required>
+</div>
+
+<div class="form-group">
+<label for="studentProgram">Programi</label>
+<select id="studentProgram" required>
+<option value="">Zgjedh programin</option>
+<option>Shkenca Kompjuterike</option>
+<option>Inxhinieri Softuerike</option>
+<option>Sisteme Informative</option>
+</select>
+</div>
+
+<div class="form-group">
+<label for="studentYear">Viti</label>
+<select id="studentYear" required>
+<option value="">Zgjedh vitin</option>
+<option>1</option>
+<option>2</option>
+<option>3</option>
+<option>4</option>
+</select>
+</div>
+
+<div class="form-group">
+    <label for="studentStatus">Statusi</label>
+    <select id="studentStatus" required>
+        <option value="Aktive">Aktiv</option>
+           <option value="Joaktiv">Joaktiv</option>
+    </select>
+</div>
+</div>
+
+<button type="submit" class="button">
+Ruaj Studentin
+</button>
+
+<button type="button" class="button button-outline"
+id="cancelStudentForm">
+Anulo
+</button>
+
+<p id="studentMessage" class="form-message"></p>
+
+</form>
+
+<div class="table-wrapper">
+
+<table class="student-table">
+
+<thead>
+<tr>
+<th>#</th>
+<th>Emri dhe Mbiemri</th>
+<th>Email</th>
+<th>Programi</th>
+<th>Viti</th>
+<th>Statusi</th>
+</tr>
+</thead>
+
+<tbody id="studentTableBody">
+
+<tr>
+<td>1</td>
+<td>Arta Berisha</td>
+<td>arta.berisha@example.com</td>
+<td>Informatikë</td>
+<td>2</td>
+<td><span class="status">Aktiv</span></td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>Besnik Gashi</td>
+<td>besnik.gashi@example.com</td>
+<td>Biznes</td>
+<td>3</td>
+<td><span class="status">Aktiv</span></td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>Era Hoxha</td>
+<td>era.hoxha@example.com</td>
+<td>Ekonomi</td>
+<td>1</td>
+<td><span class="status">Aktiv</span></td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>Drin Krasniqi</td>
+<td>drin.krasniqi@example.com</td>
+<td>Informatikë</td>
+<td>2</td>
+<td><span class="status inactive">Joaktiv</span></td>
+</tr>
+
+<tr>
+<td>5</td>
+<td>Albina Krasniqi</td>
+<td>albina.krasniqi@example.com</td>
+<td>Inxhinieri</td>
+<td>3</td>
+<td><span class="status">Aktiv</span></td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+<p id="noStudents" class="no-students" hidden>
+Nuk u gjet asnjë student.
+</p>
+
+</section>
+
+</main>
+
+<footer class="footer">
+<p>© 2026 StudentHub · Projekt studentor.</p>
+</footer>
+
+</body>
+</html>

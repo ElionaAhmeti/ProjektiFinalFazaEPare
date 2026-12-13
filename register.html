@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register | StudentHub</title>
+
+<link rel="stylesheet" href="register.css">
+<script src="register.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="nav-wrap">
+
+<a class="logo" href="index.html">
+    🎓 Student<span>Hub</span>
+</a>
+
+<nav aria-label="Navigimi kryesor">
+        <a href="ballina.html">Ballina</a>
+        <a href="students.html">Studentët</a>
+        <a href="courses.html">Kurset</a>
+        <a href="rrethnesh.html">Rreth Nesh</a>
+        <a href="login.html">Login</a>
+        <a href="register.html" class="nav-cta active">Regjistrohu</a>
+    </nav>
+
+</div>
+</header>
+
+<main class="register-page">
+
+<section class="register-container">
+
+<div class="register-info">
+
+<span class="register-label">BASHKOHU ME NE</span>
+
+<h1>Krijo llogarinë tënde në StudentHub</h1>
+
+       <p>
+          Regjistrohu në platformën tonë dhe përfito nga
+          mundësitë për të menaxhuar studentët, kurset
+          dhe aktivitetet akademike në një vend.
+   </p>
+
+<div class="register-benefits">
+
+<div class="benefit-item">
+<span>✓</span>
+<p>Menaxhim i lehtë i kurseve</p>
+</div>
+
+<div class="benefit-item">
+<span>✓</span>
+<p>Qasje në informacionet akademike</p>
+</div>
+
+<div class="benefit-item">
+<span>✓</span>
+<p>Platformë e thjeshtë dhe praktike</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="register-form-box">
+
+<div class="register-form-heading">
+<h2>Regjistrohu</h2>
+<p>Plotëso të dhënat për të krijuar llogarinë.</p>
+</div>
+
+<form id="registerForm">
+
+<div class="register-input-row">
+
+<div class="register-field">
+      <label for="firstName">Emri</label>
+      <input type="text" id="firstName" name="firstName" placeholder="Shkruaj emrin" required>
+</div>
+
+<div class="register-field">
+      <label for="lastName">Mbiemri</label>
+      <input type="text" id="lastName" name="lastName" placeholder="Shkruaj mbiemrin" required>
+</div>
+
+</div>
+
+<div class="register-field">
+      <label for="registerEmail">Email adresa</label>
+      <input type="email" id="registerEmail" name="email" placeholder="example@email.com" required>
+</div>
+
+<div class="register-field">
+     <label for="registerPassword">Fjalëkalimi</label>
+     <input type="password" id="registerPassword" name="password" placeholder="Krijo një fjalëkalim" required minlength="6">
+</div>
+
+<div class="register-field">
+     <label for="confirmPassword">Konfirmo fjalëkalimin</label>
+     <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Përsërite fjalëkalimin" required>
+</div>
+
+<div class="register-field">
+<label for="studyProgram">Programi i studimit</label>
+
+<select id="studyProgram" name="studyProgram" required>
+     <option value="">Zgjedh programin</option>
+     <option value="Shkenca Kompjuterike">Shkenca Kompjuterike</option>
+     <option value="Inxhinieri Kompjuterike">Inxhinieri Kompjuterike</option>
+     <option value="Ekonomi">Ekonomi</option>
+     <option value="Arkitekturë">Arkitekturë</option>
+</select>
+</div>
+
+<div class="register-checkbox">
+     <input type="checkbox" id="terms" name="terms" required>
+
+<label for="terms">Pajtohem me kushtet e përdorimit.</label>
+</div>
+
+<button type="submit" class="register-submit">Krijo llogarinë</button>
+
+</form>
+
+<p class="register-login">Ke tashmë një llogari?
+      <a href="login.html">Kyçu këtu</a>
+</p>
+
+</div>
+
+</section>
+
+</main>
+
+<footer class="footer">
+<p>© 2026 StudentHub. Të gjitha të drejtat e rezervuara.</p>
+</footer>
+
+</body>
+</html>

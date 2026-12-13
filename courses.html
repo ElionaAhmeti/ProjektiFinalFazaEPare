@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kurset | StudentHub</title>
+
+<link rel="stylesheet" href="courses.css">
+<script src="courses.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+<div class="nav-wrap">
+
+<a class="logo" href="index.html">
+🎓 Student<span>Hub</span>
+</a>
+
+<nav aria-label="Navigimi kryesor">
+<a href="ballina.html">Ballina</a>
+<a href="students.html">Studentët</a>
+<a href="courses.html" class="active">Kurset</a>
+<a href="index.html#about">Rreth Nesh</a>
+<a href="login.html">Login</a>
+<a href="register.html" class="nav-cta">Register</a>
+</nav>
+
+</div>
+</header>
+
+
+
+<main class="courses-container">
+
+
+<section class="courses-heading">
+
+    <div class="heading-text">
+        <h1>Kurset</h1>
+        <p>Këtu mund të shikoni kurset në dispozicion.</p>
+    </div>
+
+    <div class="courses-search">
+        <input type="text"  id="courseSearch" placeholder="Kerko kursin...">
+        <span>🔍</span>
+    </div>
+
+</section>
+
+<section class="courses-section">
+
+<div class="courses-section-title">
+
+<div>
+<h2>Kurset e disponueshme</h2>
+<p>Zgjedh kursin që dëshiron të ndjekësh.</p>
+</div>
+
+<span class="course-count">4 Kurse</span>
+
+</div>
+
+<div class="courses-grid">
+
+<article class="course-card">
+
+<div class="course-image">
+<img src="FOTOT/Programim.avif"
+alt="Kompjuter për programim">
+</div>
+
+<div class="course-content">
+
+<span class="course-category programming">
+PROGRAMIM
+</span>
+
+<h3>Java</h3>
+
+<p>
+Mëso bazat e programimit dhe
+zhvillo aplikacione me Java.
+</p>
+
+<div class="course-info">
+<span>👨‍🏫 Prof. Arben Gashi</span>
+<span>🕒 12 Javë</span>
+</div>
+
+<button class="course-button"
+data-course="java">
+Shiko më shumë
+</button>
+
+<div class="course-details" id="java" hidden>
+<p>
+Në këtë kurs mësohen variablat,
+kushtet, ciklet, metodat dhe
+programimi i orientuar në objekte.
+</p>
+</div>
+
+</div>
+</article>
+
+<article class="course-card">
+
+<div class="course-image">
+<img src="FOTOT/Database.avif"
+alt="Ilustrim i databazës">
+</div>
+
+<div class="course-content">
+
+<span class="course-category database">
+DATABAZA
+</span>
+
+<h3>Bazat e të Dhënave</h3>
+
+<p>
+Kupto organizimin, ruajtjen dhe
+menaxhimin e të dhënave.
+</p>
+
+<div class="course-info">
+<span>👨‍🏫 Prof. Besnik Saliu</span>
+<span>🕒 10 Javë</span>
+</div>
+
+<button class="course-button"
+data-course="database">
+Shiko më shumë
+</button>
+
+<div class="course-details" id="database" hidden>
+<p>
+Mëso tabelat, relacionet,
+çelësat primarë, çelësat e huaj
+dhe komandat SQL.
+</p>
+</div>
+
+</div>
+</article>
+
+<article class="course-card">
+
+<div class="course-image">
+<img src="FOTOT/web.avif"
+alt="Ilustrim i zhvillimit web">
+</div>
+
+<div class="course-content">
+
+<span class="course-category web">
+WEB DEVELOPMENT
+</span>
+
+<h3>Dizajnim dhe Zhvillim Web</h3>
+
+<p>
+Krijo faqe moderne duke përdorur
+HTML, CSS dhe JavaScript.
+</p>
+
+<div class="course-info">
+<span>👩‍🏫 Prof. Greta Ahma</span>
+<span>🕒 14 Javë</span>
+</div>
+
+<button class="course-button"
+data-course="web">
+Shiko më shumë
+</button>
+
+<div class="course-details" id="web" hidden>
+<p>
+Mëso strukturimin e faqeve,
+dizajnimin me CSS dhe
+funksionalitetin me JavaScript.
+</p>
+</div>
+
+</div>
+</article>
+
+<article class="course-card">
+
+<div class="course-image">
+<img src="FOTOT/networks.avif"
+alt="Ilustrim i rrjetave kompjuterike">
+</div>
+
+<div class="course-content">
+
+<span class="course-category networks">
+RRJETA KOMPJUTERIKE
+</span>
+
+<h3>Rrjetat Kompjuterike</h3>
+
+<p>
+Mëso si funksionojnë rrjetat dhe
+komunikimi ndërmjet pajisjeve.
+</p>
+
+<div class="course-info">
+<span>👨‍🏫 Prof. Driton Aliu</span>
+<span>🕒 11 Javë</span>
+</div>
+
+<button class="course-button"
+data-course="networks">
+Shiko më shumë
+</button>
+
+<div class="course-details" id="networks" hidden>
+<p>
+Mëso adresimin IP, pajisjet e
+rrjetit, protokollet dhe
+konfigurimin e rrjetave.
+</p>
+</div>
+
+</div>
+</article>
+
+</div>
+</section>
+
+</main>
+
+<footer class="footer">
+<p>© 2026 StudentHub. Të gjitha të drejtat e rezervuara.</p>
+</footer>
+
+</body>
+</html>

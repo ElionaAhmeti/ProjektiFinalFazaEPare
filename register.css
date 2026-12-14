@@ -252,7 +252,14 @@ border-radius: 6px;
 background-color: #102d63;
 color: white;
 }
+.register-submit a{
+    color: white;
+    text-decoration: none;
+}
 
+.register-submit a:hover{
+    color: black;
+}
 
 .footer {
     background-color: #102d63;
@@ -261,6 +268,7 @@ color: white;
     padding: 13px 15px;
     margin-top: 40px;
 }
+
 
 .footer p {
     font-size: 13px;
